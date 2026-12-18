@@ -1,0 +1,14 @@
+{
+  "name": "geo-cad-app",
+  "version": "1.0.0",
+  "description": "几何公式与CAD助手",
+  "main": "index.js",
+  "scripts": {},
+  "dependencies": {
+    "@capacitor/core": "^8.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.2.0",
+    "@capacitor/android": "^8.2.0"
+  }
+}
